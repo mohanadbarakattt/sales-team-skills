@@ -1,0 +1,14 @@
+{
+  "name": "sales-team-skills",
+  "owner": {
+    "name": "Mohanad Barakat"
+  },
+  "description": "Your AI finds companies that fit, writes first messages worth answering, prepares calls and writes proposals.",
+  "plugins": [
+    {
+      "name": "sales-team",
+      "source": "./",
+      "description": "Your AI finds companies that fit, writes first messages worth answering, prepares calls and writes proposals."
+    }
+  ]
+}
